@@ -34,12 +34,12 @@ Jaiden Ferraccioli
 
 Henry Ohmit
 
->[Web Application Front End, Marketing (Video), Unit Testing (Quality Assurance)]
+>[WebApp Frontend, Marketing (Video), Unit Testing (Quality Assurance)]
 
 James Norris
 
-> [Hub/Server, Back End, Security]
+> [WebApp Backend, Hub Backend, Security]
 
 Kevin Wong
 
-> [Command and Data Handling, Unit Testing (Quality Assurance)]
+> [Command and Data Handling, WebApp Backend, Hub Backend, Unit Testing (Quality Assurance)]
