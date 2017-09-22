@@ -1,7 +1,3 @@
-Welcome to the Lux wiki!
-
-<h2>Story</h2>
-
 <h2>MVP</h2>
 
 Hardware device for wireless Off/On placed between lamp and lightbulb terminals. RaspberryPi 3 server to enable wireless operation of multiple devices (will connect to a router and have a static IP address assigned to it). Webpage for remote control, allowing messages to be sent from the web client to the server and then routed to the device (another client). The user of this device would connect their new Lux to their computer to run a simple setup program, allowing them to view specific information regarding their device, i.e. serial number, and edit network information such as the IP address and port number assigned to the hub (server) and the network ssid and password for the wireless network. The Lux would replace the socket the light bulb is placed in, and would need to be properly connected with the lamp. The lamp light socket will both power the Lux Wi-Fi light socket and the light bulb connected to the other Lux terminal. The user would be able to control particular lights within their house using the accompanying webpage. 
@@ -32,20 +28,18 @@ Hardware device for wireless Off/On placed between lamp and lightbulb terminals.
 
 <h2>Team Roles</h2>
 
-Hardware [Hardware]  -  Jaiden
+Jaiden Ferraccioli
 
-Firmware [Low Level]  -  Jaiden
+>[Hardware, Firmware, Technical Documentation, User Guide]
 
-Web Application/Client [Front End] - Henry
+Henry Ohmit
 
-Hub/Server [Back End] - James
+>[Web Application Front End, Marketing (Video), Unit Testing (Quality Assurance)]
 
-Data + Protocol Integration [Command and Data Handling] - Kevin
+James Norris
 
-Security - James
+> [Hub/Server, Back End, Security]
 
-Documentation [Technical Spec Sheets and User Guides/Setup Guides] - Jaiden
+Kevin Wong
 
-Video [Marketing and PR] - Henry
-
-Unit Testing [Quality Assurance] - Henry + Kevin
+> [Command and Data Handling, Unit Testing (Quality Assurance)]
