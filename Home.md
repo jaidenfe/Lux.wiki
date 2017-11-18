@@ -1,3 +1,7 @@
+<h2> View our Technical Documentation for a full description of components and software we used to construct this project.</h2>
+
+https://docs.google.com/document/d/1ECuyzqxtt6lQNGflu3DUTQJjVMZ0nyxfe2MuDRHNcpA/
+
 <h2>MVP</h2>
 
 Hardware device for wireless Off/On placed between lamp and lightbulb terminals. RaspberryPi 3 server to enable wireless operation of multiple devices (will connect to a router and have a static IP address assigned to it). Webpage for remote control, allowing messages to be sent from the web client to the server and then routed to the device (another client). 
