@@ -1,4 +1,4 @@
-<h2> View our Technical Documentation for a full description of components and software we used to construct this project.</h2>
+<h2> View our Technical Documentation for a full description of components and software we used to construct this project.</h2> <p> UB email address is requred </p>
 
 https://docs.google.com/document/d/1ECuyzqxtt6lQNGflu3DUTQJjVMZ0nyxfe2MuDRHNcpA/
 
